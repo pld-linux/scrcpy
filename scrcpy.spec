@@ -1,13 +1,13 @@
 Summary:	Display and control your Android device
 Name:		scrcpy
-Version:	5.0.1
-Release:	3
+Version:	5.1
+Release:	1
 License:	Apache v2.0
 Group:		Applications
 Source0:	https://github.com/Genymobile/scrcpy/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	6ac4ad68dd4bd99e0d02e899537bab17
+# Source0-md5:	0e22a64cebf6ab8bea9960db1d1bceaf
 Source1:	https://github.com/Genymobile/scrcpy/releases/download/v%{version}/%{name}-server-v%{version}
-# Source1-md5:	55a1ef0a811f1cb0d417084b70e0a630
+# Source1-md5:	aa8878b6fc14392a625d1de9537471e7
 URL:		https://github.com/Genymobile/scrcpy
 BuildRequires:	SDL3-devel >= 3.2.0
 BuildRequires:	ffmpeg-devel >= 6.0
